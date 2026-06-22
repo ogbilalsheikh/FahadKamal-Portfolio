@@ -30,14 +30,14 @@ function Skills() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5 items-stretch">
 
           <div className="border border-[#174646] rounded-2xl p-4 sm:p-6 hover:border-[#E5C83A] transition-all duration-300">
             <div className="flex justify-center mb-3 sm:mb-4">
               <FaCode className="text-[30px] sm:text-[42px] text-orange-400" />
             </div>
 
-            <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4">
+           <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4 h-12 sm:h-14 flex items-center justify-center">
               Front-End Development
             </h3>
 
@@ -51,8 +51,8 @@ function Skills() {
 <FaReact className="text-[30px] sm:text-[42px] text-cyan-400" />
             </div>
 
-            <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4">
-              Rect JS
+           <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4 h-12 sm:h-14 flex items-center justify-center">
+              React JS
             </h3>
 
             <div className="bg-[#E5C83A] rounded-xl py-1.5 sm:py-2 text-center text-sm sm:text-base font-medium text-black">
@@ -65,7 +65,7 @@ function Skills() {
       <FaJs className="text-[30px] sm:text-[42px] text-yellow-400" />
             </div>
 
-            <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4">
+            <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4 h-12 sm:h-14 flex items-center justify-center">
               Javascript
             </h3>
 
@@ -79,7 +79,7 @@ function Skills() {
               <FaMobileAlt className="text-[30px] sm:text-[42px] text-blue-500" />
             </div>
 
-            <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4">
+           <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4 h-12 sm:h-14 flex items-center justify-center">
               Responsive Design
             </h3>
 
@@ -93,7 +93,7 @@ function Skills() {
               <FaPlug className="text-[30px] sm:text-[42px] text-green-500" />
             </div>
 
-            <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4">
+           <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4 h-12 sm:h-14 flex items-center justify-center">
               API Integration
             </h3>
 
@@ -107,7 +107,7 @@ function Skills() {
               <FaServer className="text-[30px] sm:text-[42px] text-purple-500" />
             </div>
 
-            <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4">
+           <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4 h-12 sm:h-14 flex items-center justify-center">
               Backend Development
             </h3>
 
@@ -121,7 +121,7 @@ function Skills() {
               <FaDatabase className="text-[30px] sm:text-[42px] text-orange-500" />
             </div>
 
-            <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4">
+           <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4 h-12 sm:h-14 flex items-center justify-center">
               Database Management
             </h3>
 
@@ -135,7 +135,7 @@ function Skills() {
               <FaLightbulb className="text-[30px] sm:text-[42px] text-yellow-300" />
             </div>
 
-            <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4">
+           <h3 className="text-white text-center text-sm sm:text-[18px] mb-3 sm:mb-4 h-12 sm:h-14 flex items-center justify-center">
               Problem Solving
             </h3>
 

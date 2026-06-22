@@ -7,7 +7,7 @@ import Btn from './Btn';
 function Hero() {
 
     return (
-        <section   className="py-40 sm:py-14 md:py-28 px-4 scroll-mt-24" id='heroSection'>
+        <section className="py-40 sm:py-14 md:py-28 px-4 scroll-mt-24" id='heroSection'>
             <div className="relative max-w-6xl mx-auto flex flex-col gap-10 md:gap-16">
 
                 <Loader top="35%" left="5%" />
@@ -16,10 +16,9 @@ function Hero() {
                 <div className="text-center text-white">
                     <div className='flex justify-center gap-2'>
 
-                            <p className="text-xs sm:text-sm md:text-base text-gray-300 mb-3">
-                                Hi! 👋 My name is
-                            </p>
-
+                        <p className="text-xs sm:text-sm md:text-base text-gray-300 mb-3">
+                            Hi! 👋 My name is
+                        </p>
                             <TypeWriter />
                     </div>
 
@@ -44,7 +43,7 @@ function Hero() {
                         </h1>
                     </h1>
 
-                   <Btn name=" Hire Me →"/>
+                    <Btn name=" Hire Me →" />
 
                 </div>
 
@@ -53,7 +52,7 @@ function Hero() {
 
                         <div className="text-center flex-1">
                             <h2 className="font-bold text-2xl sm:text-3xl lg:text-4xl">
-                                 <Counter end={8} suffix="+" />
+                                <Counter end={8} suffix="+" />
                             </h2>
                             <p className="text-xs sm:text-sm lg:text-base">
                                 Years Of Experience
@@ -71,7 +70,7 @@ function Hero() {
 
                         <div className="text-center flex-1">
                             <h2 className="font-bold text-2xl sm:text-3xl lg:text-4xl">
-                                 <Counter end={90} suffix="%+" />
+                                <Counter end={90} suffix="%+" />
                             </h2>
                             <p className="text-xs sm:text-sm lg:text-base">
                                 Client Satisfaction

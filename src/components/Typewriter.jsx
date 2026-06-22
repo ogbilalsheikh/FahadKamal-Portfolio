@@ -30,10 +30,10 @@ function TypeWriter() {
   }, [displayText, isDeleting]);
 
  return (
-  <span className="inline-block w-[11ch] text-yellow-400 font-semibold text-left">
-    {displayText}
-    <span className="animate-pulse">|</span>
-  </span>
+<span className="inline-block w-[11ch] text-yellow-400 font-semibold text-xs sm:text-sm md:text-base text-left">
+  {displayText}
+  <span className="animate-pulse">|</span>
+</span>
 );
 }
 
