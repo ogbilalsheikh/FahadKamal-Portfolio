@@ -19,7 +19,7 @@ function Hero() {
                         <p className="text-xs sm:text-sm md:text-base text-gray-300 mb-3">
                             Hi! 👋 My name is
                         </p>
-                            <TypeWriter />
+                        <TypeWriter />
                     </div>
 
                     <h1 className="font-bold leading-tight mb-6
@@ -30,17 +30,14 @@ function Hero() {
                     xl:text-7xl">
 
 
-                        <span className="text-yellow-300">
+                        <span className=" text-yellow-300">
                             Software
                         </span>{" "}
                         Developer and{" "}
-                        <h1>
-                            <span className="text-yellow-300">
-                                Problem
-                            </span>{" "}
-                            Solver
+                        <span className="text-yellow-300 block">
+                            Problem <span className='text-white'>Solver</span>
+                        </span>{" "}
 
-                        </h1>
                     </h1>
 
                     <Btn name=" Hire Me →" />
